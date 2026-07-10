@@ -1,0 +1,65 @@
+{
+  "base_url": "https://example.com",
+  "login_path": "/login",
+  "email_path": "/login",
+  "password_path": "/login/password",
+  "otp_path": "/login/otp",
+  "session_check_path": "/account",
+  "email_field": "email",
+  "password_field": "password",
+  "otp_field": "otp",
+  "csrf_field_names": [
+    "csrf_token",
+    "_token",
+    "authenticity_token",
+    "csrfmiddlewaretoken"
+  ],
+  "extra_form_fields": {},
+  "combined_email_password": false,
+  "success_url_contains": ["/account", "/dashboard", "/home", "/library", "/my", "/courses"],
+  "otp_url_contains": ["/otp", "/verify", "/2fa", "/mfa", "/code", "/confirm"],
+  "password_url_contains": ["/password", "/pass", "/signin", "/login"],
+  "failure_markers": [
+    "invalid",
+    "incorrect",
+    "wrong password",
+    "try again",
+    "not found",
+    "expired",
+    "too many",
+    "unable to"
+  ],
+  "courses_path": "/courses",
+  "courses_link_selectors": [
+    "a[href*='course']",
+    "a[href*='courses']",
+    "a[href*='learn']",
+    "a[href*='class']",
+    "a[href*='program']",
+    ".course-card a",
+    ".course a",
+    "[data-course] a"
+  ],
+  "lesson_link_selectors": [
+    "a[href*='lesson']",
+    "a[href*='lecture']",
+    "a[href*='module']",
+    "a[href*='chapter']",
+    "a[href*='curriculum']",
+    "a[href*='watch']",
+    ".lesson a",
+    ".curriculum a",
+    ".syllabus a",
+    "nav a"
+  ],
+  "video_extensions": [".mp4", ".webm", ".m3u8", ".mov", ".mkv"],
+  "file_extensions": [".pdf", ".zip", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".mp3", ".wav", ".docx", ".pptx"],
+  "media_link_selectors": [
+    "a[href]",
+    "video source",
+    "video[src]",
+    "audio source",
+    "audio[src]"
+  ],
+  "title_selectors": ["h1", "title"]
+}
